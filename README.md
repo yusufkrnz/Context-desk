@@ -9,11 +9,19 @@ See why your coding agent drifts: what filled its context, when it was compacted
 npx context-desk
 ```
 
+Free and local. Made by [Rendip](https://rendip.app).
+
 ![context-desk demo: run one command, see your sessions](https://raw.githubusercontent.com/yusufkrnz/Context-desk/main/docs/demo.gif)
 
 <sub>Recorded on the author's real history in share mode: names are replaced, numbers are not.</sub>
 
 ![Problem, what it does, what you do with it](https://raw.githubusercontent.com/yusufkrnz/Context-desk/main/docs/problem-solution-impact.svg)
+
+## What is Rendip?
+
+<a href="https://rendip.app"><img src="https://docs.rendip.app/logo-large.png" width="72" alt="Rendip"></a>
+
+context-desk shows where a session lost its context. [Rendip](https://rendip.app) keeps the decisions you would otherwise explain again, so Claude Code can look them up over MCP. It is a paid product with a 3-day trial. [Set it up with Claude Code](https://docs.rendip.app/claude-code).
 
 ## What you see
 
@@ -55,12 +63,6 @@ Snapshot of 28 sessions across 8 projects, 2026-10-15:
 | Corrections | phrases like "no", "wrong", "I told you", "yine olmadı"; tuned to undercount |
 | What filled the context | estimated from text length; what can't be placed shows as "Other" |
 | The 40% line | a practitioner's rule of thumb (Dex Horthy), not a measurement |
-
-## From the same author: Rendip
-
-<a href="https://rendip.app"><img src="https://docs.rendip.app/logo-large.png" width="72" alt="Rendip"></a>
-
-context-desk shows where a session lost its context. [Rendip](https://rendip.app) keeps the decisions you would otherwise explain again, so Claude Code can look them up over MCP. It is a paid product with a 3-day trial. [Set it up with Claude Code](https://docs.rendip.app/claude-code).
 
 ## Options
 
